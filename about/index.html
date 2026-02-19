@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Halina Cox</title>
+    
+    <!-- Global styles for header/footer -->
+    <link rel="stylesheet" href="/styles.css" />
+    
+    <!-- Page-specific styles -->
+    <link rel="stylesheet" href="/about/about.css" />
+  </head>
+  <body>
+    <!-- Include header -->
+    <div id="header-placeholder"></div>
+
+    <main>
+      <section class="content">
+        <div class="about-inline">
+          <img
+            class="about-img"
+            src="/images/about-img.png"
+            alt="Halina Cox - Software Engineer"
+          />
+          <div class="about-text">
+            <h1 class="about-title">ABOUT ME</h1>
+            <p>
+              I'm a first-generation college graduate raised in a hardworking immigrant 
+              family, where resilience wasn't optional—it was how we lived. I worked my 
+              way through UC Davis never imagining my career would take me from event 
+              planning to building software at one of the world's leading tech companies.
+            </p>
+            <p>
+              I started in event planning, coordinating 80+ high-stakes events and managing 
+              six-figure budgets. That led me to Affirm as an Executive Assistant, then to 
+              Cisco Meraki, where I quickly moved from supporting leadership to designing 
+              the systems that helped a global technical organization scale. I built onboarding 
+              programs, operating frameworks, and processes that became company-wide standards. 
+              Work that required equal parts strategy, execution, and an obsessive attention to 
+              detail.
+            </p>
+            <p>
+              Then came the pivot. A data-heavy project at Meraki made me realize I wanted to 
+              do more than manage systems. I wanted to build them. So I taught myself to code. 
+              What started as curiosity turned into an intensive bootcamp, an apprenticeship, 
+              and eventually a full-time role as a Software Engineer on Meraki's award-winning 
+              Dashboard API team. I spent three years shipping features in React, TypeScript, 
+              Ruby on Rails, and PostgreSQL—building integrations, analytics tools, and API 
+              functionality used by thousands of network administrators worldwide.
+            </p>
+            <p>
+              Outside of work, I'm a former certified personal trainer who's still deeply 
+              invested in health, strength, and sustainable routines. I'm currently building 
+              a fitness app, chasing two young kids around the Bay Area, and constantly looking 
+              for balance between ambition and everyday life. Whether it's Pilates, trying new 
+              recipes, or exploring new places with my family, I believe the best work comes 
+              from a life that's full, intentional, and grounded.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Include footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      fetch('/header.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('header-placeholder').innerHTML = data;
+        });
+
+      fetch('/footer.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('footer-placeholder').innerHTML = data;
+        });
+    </script>
+    <script src="/menu.js"></script>
+  </body>
+</html>
